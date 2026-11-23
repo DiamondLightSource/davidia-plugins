@@ -34,7 +34,6 @@ davidia-box = "core.plugins:BoxProfilePlugin"
 davidia-axis = "core.plugins:AxisProfilePlugin"
 davidia-integration = "core.plugins:AxisIntegrationPlugin"
 davidia-sum = "core.plugins:IntersectionSumPlugin"
-davidia-nxs-source = "source_plugins.core.plugins:NXSImageSourcePlugin"
 
 
 [tool.setuptools.package-data]
